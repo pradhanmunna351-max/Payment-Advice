@@ -1,0 +1,5 @@
+{
+  "name": "Seller Finance Reconciliation Engine",
+  "description": "A robust financial tool to reconcile seller orders by deriving price values from multiple supporting revenue, order flow, and tax reports using strict priority matching logic.",
+  "requestFramePermissions": []
+}
